@@ -1,0 +1,13 @@
+Enviando facturas......
+<br>Enviando resumen diario......<br>
+
+20123456788-RC-20230107-001
+
+ resumen diario '2023-01-07' empresa 20123456788 sin item 
+ <br>Enviando resumen diario anulados......<br>
+
+20123456788-RC-20230107-002
+Enviando comunicacion baja......<br>
+no hay registrosEnviando Guias Remision......<br>
+Código </b>0306: 0306 | {"message":"No se puede leer (parsear) el archivo XML - Detalle: http:\/\/xxx.xxx.xxx\/ol-ti-itemision-guia-gem\/guia_remision_gem: cvc-particle 2.1: in element {urn:oasis:names:specification:ubl:schema:xsd:DespatchAdvice-2}DespatchAdvice of type {urn:oasis:names:specification:ubl:schema:xsd:DespatchAdvice-2}DespatchAdviceType, found <\/DespatchAdvice> (in namespace urn:oasis:names:specification:ubl:schema:xsd:DespatchAdvice-2), but next item should be {urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}DespatchLine"}
+Código </b>0306: 0306 | {"message":"No se puede leer (parsear) el archivo XML - Detalle: http:\/\/xxx.xxx.xxx\/ol-ti-itemision-guia-gem\/guia_remision_gem: cvc-particle 2.1: in element {urn:oasis:names:specification:ubl:schema:xsd:DespatchAdvice-2}DespatchAdvice of type {urn:oasis:names:specification:ubl:schema:xsd:DespatchAdvice-2}DespatchAdviceType, found <\/DespatchAdvice> (in namespace urn:oasis:names:specification:ubl:schema:xsd:DespatchAdvice-2), but next item should be {urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2}DespatchLine"}

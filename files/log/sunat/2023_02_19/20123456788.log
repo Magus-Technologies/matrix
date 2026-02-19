@@ -1,0 +1,69 @@
+Enviando facturas......
+<br>Enviando resumen diario......<br>
+
+20123456788-RC-20230219-001
+
+ resumen diario '2023-02-19' empresa 20123456788 sin item 
+ <br>Enviando resumen diario anulados......<br>
+03 | B001-2623
+03 | B001-2624
+03 | B001-2625
+03 | B001-2626
+03 | B001-2632
+03 | B001-2639
+03 | B001-2647
+03 | B001-2654
+03 | B001-2655
+03 | B001-2660
+03 | B001-2684
+03 | B001-2686
+03 | B001-2688
+03 | B001-2689
+03 | B001-2690
+03 | B001-2691
+03 | B001-2692
+03 | B001-2693
+03 | B001-2694
+03 | B001-2695
+03 | B001-2696
+03 | B001-2703
+03 | B001-2710
+03 | B001-2723
+03 | B001-2724
+03 | B001-2725
+03 | B001-2735
+03 | B001-2762
+
+20123456788-RC-20230219-002
+Enviando comunicacion baja......<br>
+
+20123456788-RA-20230219-121
+Ticket :<strong>1676861976889</strong><div class="bs-callout bs-callout-success">
+    <h4>Respuesta</h4><br>
+    <table class="table">
+        <tbody>
+            <tr>
+                <td>ID</td>
+                <td>RA-20230219-121</td>
+            </tr>
+            <tr>
+                <td>Código:</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td>Descripción:</td>
+                <td>La Comunicacion de baja RA-20230219-121, ha sido aceptada</td>
+            </tr>
+        </tbody>
+    </table>
+    <br>
+        <b>Adjuntos</b><br>
+    <ul class="list-group">
+        <li class="list-group-item"><a target="_blank" href="files/20123456788-RA-20230219-121.xml"><i class="fa fa-file-code"></i>&nbsp;20123456788-RA-20230219-121.xml</a></li>
+        <li class="list-group-item">
+            <a target="_blank" href="files/R-20123456788-RA-20230219-121.zip"><i class="fa fa-file-archive"></i>&nbsp;R-20123456788-RA-20230219-121.zip</a>&nbsp;
+            <a target="_blank" title="Ver CDR" href="examples/pages/cdr-viewer.php?f=files/R-20123456788-RA-20230219-121.zip"><i class="fa fa-eye"></i></a>
+        </li>
+    </ul>
+</div>
+Enviando Guias Remision......<br>

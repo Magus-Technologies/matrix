@@ -1,0 +1,6 @@
+[27-Feb-2022 14:07:53 UTC] PHP Warning:  file_get_contents(F:\programacion\phpProjects\facturacion3\sunat\src/../resources/cert.pem): failed to open stream: No such file or directory in F:\programacion\phpProjects\facturacion3\sunat\src\Util.php on line 98
+[27-Feb-2022 14:07:53 UTC] PHP Fatal error:  Uncaught Exception: No se pudo cargar el certificado in F:\programacion\phpProjects\facturacion3\sunat\src\Util.php:100
+Stack trace:
+#0 F:\programacion\phpProjects\facturacion3\sunat\examples\factura.php(77): Util->getSee('https://e-beta....')
+#1 {main}
+  thrown in F:\programacion\phpProjects\facturacion3\sunat\src\Util.php on line 100
